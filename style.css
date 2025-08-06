@@ -1,0 +1,128 @@
+/* Reset some default styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #74ebd5 0%, #ACB6E5 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  background: #fff;
+  padding: 2rem 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(44, 62, 80, 0.2);
+  max-width: 450px;
+  width: 100%;
+}
+
+
+.weatherData{
+    background: rgba(0, 0, 0, 0.081);
+    border-radius: 10px;
+    width: 250px;
+    margin: 10px;
+    padding: 10px;
+    line-height: 30px;
+    /* font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; */
+    font-weight: 600;
+    /* color: rgb(0, 217, 255);   */
+}
+
+.weatherData:hover{
+    background-color: #dde2c3;
+    color: black;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #333;
+}
+
+form {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 0.7rem;
+  border: 1px solid #b2bec3;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+button {
+  padding: 0.7rem 1.2rem;
+  background: #0984e3;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #74b9ff;
+}
+
+.weather-card {
+  margin-top: 1rem;
+  padding: 1.2rem;
+  border-radius: 12px;
+  background: #f1f2f6;
+  box-shadow: 0 2px 8px rgba(44, 62, 80, 0.08);
+  text-align: center;
+  transition: opacity 0.3s;
+}
+
+.weather-info {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.2rem;
+  margin-top: 1rem;
+}
+
+.weather-info img {
+    text-align: center;
+  width: 64px;
+  height: 64px;
+}
+
+.error-message {
+  color: #d63031;
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 1rem;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Responsive Design */
+@media (max-width: 500px) {
+  .container {
+    padding: 1rem;
+    max-width: 95vw;
+  }
+  .weather-info {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  input[type="text"], button {
+    font-size: 0.95rem;
+    padding: 0.6rem;
+  }
+}
